@@ -1,0 +1,461 @@
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  background: var(--navy);
+  overflow: hidden;
+  padding: 60px 24px 72px;
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 80% 20%, rgba(201,168,76,0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(201,168,76,0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.heroTop {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.avatarWrap {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2.5px solid var(--gold);
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--navy-light);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heroName {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--white);
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.05em;
+}
+
+.heroRole {
+  font-size: 12px;
+  color: var(--gold);
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+
+.heroCatch {
+  font-size: clamp(26px, 6vw, 38px);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.4;
+  margin-bottom: 16px;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.02em;
+}
+
+.heroEm {
+  color: var(--gold-light);
+  font-style: normal;
+}
+
+.heroSub {
+  font-size: 14px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.heroTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.tag {
+  font-size: 11px;
+  padding: 5px 14px;
+  border-radius: 20px;
+  background: var(--gold-pale);
+  color: var(--gold-light);
+  border: 1px solid rgba(201,168,76,0.3);
+  letter-spacing: 0.5px;
+}
+
+.heroBtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btnGold {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 24px;
+  transition: opacity 0.2s;
+}
+.btnGold:hover { opacity: 0.85; }
+
+.btnLine {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #06c755;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 24px;
+  transition: opacity 0.2s;
+}
+.btnLine:hover { opacity: 0.85; }
+
+.btnGhost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: rgba(255,255,255,0.75);
+  font-size: 13px;
+  padding: 12px 24px;
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,0.25);
+  transition: border-color 0.2s, color 0.2s;
+}
+.btnGhost:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ===== LAYOUT ===== */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 64px 0;
+  background: var(--off-white);
+}
+
+.sectionDark {
+  padding: 64px 0;
+  background: var(--navy);
+}
+
+.sectionGray {
+  padding: 64px 0;
+  background: #f0ede6;
+}
+
+.sectionHead {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sectionLabel {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 3px;
+}
+
+.sectionLabelLight {
+  font-size: 10px;
+  font-weight: 700;
+  color: rgba(201,168,76,0.7);
+  letter-spacing: 3px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.05em;
+}
+
+.sectionTitleLight {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.05em;
+}
+
+/* ===== ABOUT ===== */
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 600px) {
+  .aboutGrid { grid-template-columns: 1fr; }
+}
+
+.aboutPhoto {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+
+.aboutPhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.photoLabel {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: var(--navy);
+  color: var(--gold);
+  font-size: 10px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  letter-spacing: 1px;
+  border: 1px solid rgba(201,168,76,0.3);
+}
+
+.aboutCard {
+  padding: 4px 0;
+}
+
+.aboutText {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+
+.aboutList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.aboutItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.checkIcon {
+  color: var(--gold);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ===== ACTIVITY ===== */
+.actGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 500px) {
+  .actGrid { grid-template-columns: 1fr; }
+}
+
+.actCard {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(201,168,76,0.15);
+  border-radius: 12px;
+  padding: 22px;
+  transition: border-color 0.2s;
+}
+.actCard:hover { border-color: rgba(201,168,76,0.35); }
+
+.actIcon {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.actTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.actDesc {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.7;
+}
+
+/* ===== NOTE ===== */
+.noteBlock {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 12px 12px 0;
+  padding: 28px 28px 28px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.noteDesc {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.noteCta {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 24px;
+  white-space: nowrap;
+  border: 1px solid var(--border);
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+.noteCta:hover { background: var(--navy-light); }
+
+/* ===== INSTAGRAM ===== */
+.igWrap {
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.igLink {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--gold);
+  font-weight: 700;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 2px;
+  transition: opacity 0.2s;
+}
+.igLink:hover { opacity: 0.7; }
+
+/* ===== LINE CTA ===== */
+.lineCta {
+  background: var(--navy);
+  padding: 72px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.lineCta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 70% at 50% 50%, rgba(201,168,76,0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.lineCtaInner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.lineGift {
+  display: inline-block;
+  background: var(--gold-pale);
+  color: var(--gold-light);
+  font-size: 11px;
+  padding: 5px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(201,168,76,0.3);
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+.lineTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 12px;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.05em;
+}
+
+.lineSub {
+  font-size: 13px;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.lineSub strong {
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.lineBtn {
+  display: inline-block;
+  background: #06c755;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 36px;
+  border-radius: 28px;
+  transition: opacity 0.2s;
+}
+.lineBtn:hover { opacity: 0.85; }
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #070f1e;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.footerName {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 6px;
+}
+
+.footerCopy {
+  font-size: 11px;
+  color: rgba(255,255,255,0.25);
+}
