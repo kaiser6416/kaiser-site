@@ -455,6 +455,19 @@
   margin-bottom: 6px;
 }
 
+.footerToolLink {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.footerToolLink a {
+  color: var(--gold);
+  font-weight: 700;
+}
+.footerToolLink a:hover {
+  opacity: 0.8;
+}
+
 .footerCopy {
   font-size: 11px;
   color: rgba(255,255,255,0.25);
