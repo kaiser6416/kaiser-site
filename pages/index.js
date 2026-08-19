@@ -1,5 +1,4 @@
 import Head from 'next/head'
-import Link from 'next/link'
 import styles from '../styles/Home.module.css'
 
 export default function Home() {
@@ -178,9 +177,6 @@ export default function Home() {
 
         <footer className={styles.footer}>
           <p className={styles.footerName}>かいざー｜生成AI × 授業実践家</p>
-          <p className={styles.footerToolLink}>
-            <Link href="/pixel-art">🐱 ねこドット絵メーカー（無料ツール）</Link>
-          </p>
           <p className={styles.footerCopy}>© 2026 kaiser</p>
         </footer>
       </main>
